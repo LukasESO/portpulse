@@ -10,6 +10,12 @@ terminal summary or stable JSON suitable for CI pipelines.
 go install github.com/LukasESO/portpulse/cmd/portpulse@latest
 ```
 
+To use the Go library, add its package to your module:
+
+```sh
+go get github.com/LukasESO/portpulse/pkg/probe
+```
+
 ## CLI
 
 Check one or more targets (flags can appear before or after targets):
