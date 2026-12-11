@@ -1,0 +1,17 @@
+{
+  "targets": [
+    {
+      "name": "local-api",
+      "url": "https://localhost:8443/health",
+      "timeout": "3s",
+      "expected_status": 200,
+      "expected_body": "ok",
+      "tls_warn_days": 14
+    },
+    {
+      "name": "database",
+      "url": "tcp://localhost:5432",
+      "timeout": "1s"
+    }
+  ]
+}
